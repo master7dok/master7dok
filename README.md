@@ -1,105 +1,31 @@
+# Mykhailo Babiuk
 
-# Hi, I'm Mykhailo Babiuk 👋
+**Network Infrastructure Engineer** · Kraków, Poland · [LinkedIn](https://www.linkedin.com/in/mykhailo-babiuk/)
 
-## Senior Network Infrastructure Engineer
+I've worked on Valeo's network engineering team since June 2023. I support enterprise LAN and Wi-Fi networks across **48 sites in 10 European countries** and build Python tools for network inventory and troubleshooting.
 
-**Enterprise Networking | Network Security | Network Automation**
+## From an access point to a switch port
 
-📍 Kraków, Poland | Open to new career opportunities
+I built an interactive map so engineers can trace an access point to its switch port, check link speed and status, and see whether an uplink has a backup.
 
----
+The map combines inventory from **Cisco Catalyst Center** and **Aruba Central** REST APIs with CDP and LLDP data collected over SSH. I used Python, Netmiko and Paramiko to collect data in parallel, cutting topology refresh time **from hours to minutes**. The D3.js view also exports PDF and SVG diagrams for site documentation.
 
-### About Me
+## Hands-on network engineering labs
 
-Senior Network Infrastructure Engineer with 8+ years of professional IT experience, specializing in enterprise network infrastructure, network security, industrial networking and automation.
+I'm building a [network engineering learning platform](https://github.com/master7dok/Senior-Network-Engineer-Training-Project) in English, Polish and Ukrainian. The five labs below run offline with Python 3.11 or later. Each includes sample data, a script and tests.
 
-Experienced in supporting and modernizing large-scale, multi-vendor network environments across manufacturing, R&D and corporate locations in Europe.
+| Engineering question | Explore the lab |
+| --- | --- |
+| Do two uplinks actually lead to different switches? | [CDP/LLDP topology and redundancy](https://github.com/master7dok/Senior-Network-Engineer-Training-Project/tree/main/labs/catc-topology-graph-builder) |
+| Did the Wi-Fi connection fail during authentication, key exchange or DHCP? | [802.1X and RADIUS session timeline](https://github.com/master7dok/Senior-Network-Engineer-Training-Project/tree/main/labs/wifi-radius-session-correlator) |
+| Why does a client keep switching between the same two access points? | [Wi-Fi roaming analysis](https://github.com/master7dok/Senior-Network-Engineer-Training-Project/tree/main/labs/wifi-client-roaming-analyzer) |
+| How can we count physical switches consistently across Cisco and Aruba stacks? | [Inventory normalization](https://github.com/master7dok/Senior-Network-Engineer-Training-Project/tree/main/labs/catc-aruba-central-normalizer) |
+| What could block a Catalyst upgrade before the maintenance window starts? | [Cisco IOS XE upgrade checks](https://github.com/master7dok/Senior-Network-Engineer-Training-Project/tree/main/labs/cisco-iosxe-upgrade-readiness) |
 
-Passionate about building secure, scalable, resilient and automated network infrastructure.
+## Network operations at Valeo
 
-### Professional Experience
+- **Wireless.** I manage 2,000+ Cisco and HPE Aruba access points serving 6,000+ active devices daily. I use Wi-Fi surveys to investigate interference and coverage gaps in factories, warehouses and R&D offices.
+- **Access control.** I configure and troubleshoot Cisco ISE policies for 802.1X and MAC Authentication Bypass (MAB) across corporate IT and industrial OT networks.
+- **Switching and upgrades.** I coordinated a Cisco IOS upgrade across all 48 sites with five service partners and local IT teams, from scheduling maintenance windows to checking connectivity after each change.
 
-- Enterprise network infrastructure across 48 sites in 10 European countries
-- Large-scale environments with 2,000+ network switches and 2,000+ wireless access points
-- Enterprise LAN, WLAN and industrial OT networking
-- Network architecture, modernization and lifecycle management
-- Multi-vendor network migrations and infrastructure upgrades
-- Network automation using Python, REST APIs and SSH
-- Network security, access control and segmentation
-- Advanced troubleshooting and root cause analysis
-
----
-
-### Technologies & Vendors
-
-![Cisco](https://img.shields.io/badge/Cisco-090909?style=for-the-badge&logo=cisco&logoColor=1BA0D7)
-![Aruba](https://img.shields.io/badge/HPE_Aruba-090909?style=for-the-badge&logo=aruba&logoColor=FF8300)
-![Fortinet](https://img.shields.io/badge/Fortinet-090909?style=for-the-badge&logo=fortinet&logoColor=EE3124)
-![Siemens](https://img.shields.io/badge/Siemens-090909?style=for-the-badge&logo=siemens&logoColor=009999)
-
-### Network Engineering
-
-![LAN](https://img.shields.io/badge/LAN_&_WAN-090909?style=for-the-badge)
-![Routing](https://img.shields.io/badge/Routing_&_Switching-090909?style=for-the-badge)
-![Wireless](https://img.shields.io/badge/Enterprise_Wireless-090909?style=for-the-badge)
-![OT](https://img.shields.io/badge/Industrial_OT-090909?style=for-the-badge)
-![NAC](https://img.shields.io/badge/NAC_&_802.1X-090909?style=for-the-badge)
-![ISE](https://img.shields.io/badge/Cisco_ISE-090909?style=for-the-badge)
-![Security](https://img.shields.io/badge/Network_Security-090909?style=for-the-badge)
-
-### Automation & Development
-
-![Python](https://img.shields.io/badge/Python-090909?style=for-the-badge&logo=python&logoColor=3776AB)
-![REST API](https://img.shields.io/badge/REST_API-090909?style=for-the-badge)
-![Linux](https://img.shields.io/badge/Linux-090909?style=for-the-badge&logo=linux&logoColor=FCC624)
-![Bash](https://img.shields.io/badge/Bash-090909?style=for-the-badge&logo=gnubash&logoColor=4EAA25)
-![Git](https://img.shields.io/badge/Git-090909?style=for-the-badge&logo=git&logoColor=F05032)
-![Docker](https://img.shields.io/badge/Docker-090909?style=for-the-badge&logo=docker&logoColor=2496ED)
-![JSON](https://img.shields.io/badge/JSON-090909?style=for-the-badge&logo=json&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-090909?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-
-### Network Management & Troubleshooting
-
-![Catalyst Center](https://img.shields.io/badge/Cisco_Catalyst_Center-090909?style=for-the-badge)
-![Aruba Central](https://img.shields.io/badge/Aruba_Central-090909?style=for-the-badge)
-![Wireshark](https://img.shields.io/badge/Wireshark-090909?style=for-the-badge&logo=wireshark&logoColor=1679A7)
-![Splunk](https://img.shields.io/badge/Splunk-090909?style=for-the-badge&logo=splunk&logoColor=white)
-
----
-
-### Selected Engineering Projects
-
-#### Automated Network Device Inventory
-API-driven network inventory automation integrating Cisco Catalyst Center and Aruba Central to improve infrastructure visibility and reporting.
-
-#### Interactive Network Topology Dashboard
-Automated network discovery and interactive topology visualization using Python, Netmiko, Paramiko, REST APIs and D3.js.
-
-#### Enterprise Network Modernization
-Large-scale network infrastructure upgrades, wireless migrations, hardware lifecycle management and resilient network architecture.
-
-#### Enterprise Network Engineering Professional Academy
-A personal multi-vendor network engineering learning platform featuring technical documentation, interactive simulations, troubleshooting scenarios, Python automation labs and practical engineering exercises.
-
----
-
-### Continuous Professional Development
-
-Currently expanding my expertise in:
-
-- Palo Alto Networks and PAN-OS
-- Juniper Networks and Arista Networks
-- Advanced network security and Zero Trust
-- Cloud networking and hybrid infrastructure
-- Infrastructure as Code and network programmability
-- Advanced enterprise routing and network architecture
-
----
-
-### Connect with Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mykhailo-babiuk/)
-
----
-
-*Building secure, scalable and automated network infrastructure.*
+I'm open to opportunities in **network infrastructure and automation**. [Get in touch on LinkedIn](https://www.linkedin.com/in/mykhailo-babiuk/).
