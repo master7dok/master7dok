@@ -12,7 +12,7 @@ The map combines inventory from **Cisco Catalyst Center** and **Aruba Central** 
 
 ## Hands-on network engineering labs
 
-I'm building a [network engineering learning platform](https://github.com/master7dok/Senior-Network-Engineer-Training-Project) in English, Polish and Ukrainian. The five labs below run offline with Python 3.11 or later. Each includes sample data, a script and tests.
+I'm building a [network engineering learning platform](https://github.com/master7dok/Senior-Network-Engineer-Training-Project) — a personal learning project for practicing network troubleshooting and automation in a lab environment, separate from my work at Valeo. It is available in English, Polish and Ukrainian. The five labs below run offline with Python 3.11 or later. Each includes sample data, a script and tests.
 
 | Engineering question | Explore the lab |
 | --- | --- |
